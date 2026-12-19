@@ -21,15 +21,22 @@ load_dotenv(PROJECT_ROOT / ".env")
 
 
 def _get_database_url() -> str:
+    url = ""
     try:
         if "DATABASE_URL" in st.secrets:
-            return str(st.secrets["DATABASE_URL"])
+            url = str(st.secrets["DATABASE_URL"]).strip()
     except Exception:
         pass
-    return os.getenv(
-        "DATABASE_URL",
-        "postgresql+psycopg2://analyst:change_me@localhost:5432/capstone",
-    )
+    if not url:
+        url = os.getenv(
+            "DATABASE_URL",
+            "postgresql+psycopg2://analyst:change_me@localhost:5432/capstone",
+        ).strip()
+    if url.startswith("postgres://"):
+        url = "postgresql+psycopg2://" + url[len("postgres://") :]
+    elif url.startswith("postgresql://"):
+        url = "postgresql+psycopg2://" + url[len("postgresql://") :]
+    return url
 
 
 @st.cache_resource(show_spinner=False)
