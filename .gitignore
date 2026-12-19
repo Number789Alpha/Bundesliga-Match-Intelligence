@@ -1,0 +1,23 @@
+# Secrets and environment
+.env
+.streamlit/secrets.toml
+
+# Raw downloaded data (reproducible via python -m src.extract)
+data/raw/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+
+# OS / IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log

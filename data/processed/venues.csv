@@ -1,0 +1,275 @@
+venue_id,city,stadium
+1,Regensburg,Jahnstadion
+2,Dresden,Rudolf-Harbig-Stadion
+10,Aue,Erzgebirgsstadion
+13,Osnabrück,osnatel Arena
+16,Sandhausen,Hardtwaldstadion
+19,Kiel,Holstein-Stadion
+20,Wolfsburg,Volkswagen Arena
+21,Nürnberg,easyCredit Stadion
+22,Berlin,Olympiastadion
+23,Mainz,Bruchwegstadion
+24,Sinsheim,Rhein Neckar Arena
+25,Bochum,rewirpower Stadion
+26,Freiburg,badenova Stadion
+27,Hamburg,HSH Nordbank Arena
+28,Leverkusen,BayArena
+29,Hannover,AWD Arena
+30,Frankfurt,Commerzbank Arena
+31,Köln,Rhein Energie Stadion
+32,Mönchengladbach,Borussia Park
+33,Gelsenkirchen,Veltins Arena
+34,München,Allianz Arena
+35,Dortmund,Signal Iduna Park
+36,Bremen,Weserstadion
+37,Stuttgart,Mercedes Benz Arena
+52,,
+53,Düsseldorf,ESPRIT Arena
+57,Münster,Preußenstadion
+61,Braunschweig,Eintrachtstadion
+64,Paderborn,Energieteam Arena
+67,Frankfurt/Main,Frankfurter VB Stadion
+72,Oberhausen,Stadion Niederrhein
+73,Hamburg,Millerntor-Stadion
+74,Karlsruhe,Wildparkstadion
+78,Fürth,Playmobilstadion
+79,Duisburg,MSV Arena
+80,Berlin,alter Försterei
+81,Rostock,DKB-Arena
+82,Berlin,Alte Försterei
+83,Kaiserslautern,Fritz Walter Stadion
+84,Cottbus,Stadion der Freundschaft
+85,Bielefeld,Schüco Arena
+87,Augsburg,impuls Arena
+89,Aachen,Tivoli
+153,Mainz,
+164,Augsburg,Impuls-Arena
+165,Paderborn,Energieteam-Arena
+166,Köln,
+167,Düsseldorf,Esprit-Arena
+168,Hamburg,HSH-Nordbank-Arena
+169,Oberhausen,Niederrheinstadion
+170,Bielefeld,Schüco-Arena
+171,Hamburg,Millerntor
+178,München,Allianz-Arena
+180,Duisburg,MSV-Arena
+182,Berlin,Stadion an der Alten Försterei
+183,Frankfurt,Commerzbank-Arena
+184,Dortmund,Signal-Iduna-Park
+185,Sinsheim,Rhein-Neckar-Arena
+186,Mainz,Stadion am Bruchweg
+188,Hoffenheim,Rhein-Neckar-Arena
+190,Bochum,Rewirpower-Stadion
+339,Aalen,Scholz-Arena
+350,Braunschweig,Eintracht-Stadion
+354,Ingolstadt,Audi-Sportpark
+356,Frankfurt,Frankfurter Volksbank-Stadion
+357,Osnabrück,Osnatel-Arena
+359,Braunschweig,Eintracht-Stadion an der Hamburger Strasse
+362,Hamburg,Imtech-Arena
+366,Fürth,Trolli-Arena
+385,Gelsenkirchen,Arena Auf Schalke
+403,Gelsenkirchen,Veltins-Arena
+404,Hamburg,Imtech Arena
+405,Bochum,Ruhrstadion
+406,Duisburg,Schauinsland-Reisen Arena
+409,Bochum,rewirpowerSTADION
+411,Heidenheim,Voith-Arena
+412,Duisburg,Schauinsland-Reisen-Arena
+420,Cottbus,
+421,Stadt,Stadion
+423,Dresden,Glücksgas-Stadion
+425,Hannover,AWD-Arena
+426,Stuttgart,Mercedes-Benz-Arena
+427,Köln,Rhein-Energie-Stadion
+428,Augsburg,SGL-Arena
+429,Mainz,Coface-Arena
+430,Hamburg,
+432,Nürnberg,Easy-Credit-Stadion
+433,Freiburg,Badenova-Stadion
+434,Hoffenheim,Wirsol Rhein-Neckar-Arena
+435,Wolfsburg,Volkswagen-Arena
+436,Gladbach,Stadion im Borussia-Park
+437,Kaiserslautern,Fritz-Walter-Stadion
+441,Darmstadt,Stadion am Böllenfalltor
+442,Frankfurt,Commerzbank-Arema
+444,Mönchengladbach,Borussia-Park
+445,Mönchengladbach,Stadion im Borussia-Park
+465,Mainz,Coface Arena
+467,Magdeburg,MDCC-Arena
+478,Leipzig,Red Bull Arena
+484,Duisburg,Wedaustadion
+485,München,AA
+486,Nürnberg,easyCredit-Stadion
+487,Wolfsburg,
+489,Leverkusen,
+490,Freiburg,Mega Solar Stadion
+491,München,Alianz Arena
+492,Bremen,Weser-Stadion
+493,Stuttgart,Mercedes-Benz Arena
+494,Augsburg,SGL Arena
+495,Köln,ReinEnergieStadion
+497,Frankfurt,
+498,Frankfurt,Frankfurter Voksbankstadion
+508,Stuttgart,Gottlieb-Daimler-Stadion
+509,Köln,RheinEnergieStadion
+511,Sinsheim,WIRSOL Rhein-Neckar-Arena
+513,Berlin,
+514,,ESPRIT arena
+515,,Trolli ARENA
+516,Freiburg,MAGE SOLAR Stadion
+517,,Wirsol Rhein-Neckar-Arena
+573,München,
+597,Ingolstadt,Audi Sportpark
+598,Aue,Sparkassen-Erzgebirgsstadion
+602,Hamburg,Stadion am Millerntor
+613,Stuttgart,
+616,Kalsruhe,Wildparkstadion
+628,Regensburg,Städtisches Jahnstadion
+629,Frankfurt,Frankfurter Volksbank Stadion
+630,Dresden,Glückgas Stadion
+642,Dresden,Glücksgas Stadion
+643,,Mercedes-Benz-Arena
+644,,AWD-Arena
+645,,Stadion im Borussia-Park
+646,,MAGE SOLAR Stadion
+648,,SGL-Arena
+649,Stadt,Stadion im Borussia-Park
+650,,Ruhrstadion
+652,Wolfsburg,Volkswagenarena
+653,,Allianz Arena
+654,Stadt,Mercedes-Benz-Arena
+655,,Easy-Credit-Stadion
+656,Stadt,Imtech-Arena
+658,Cottbus,Stadio der Freundschaft
+659,,Veltins-Arena
+660,,Coface-Arena
+661,,Trolli-Arena
+662,,Esprit-Arena
+664,Stadt,MAGE SOLAR Stadion
+665,München,Alianz-Arena
+666,Frankfurt,Commerzbankarena
+667,,Weserstadion
+668,Nürnberg,Frankenstadion
+669,,Allianz-Arena
+670,Stadt,Volkswagen-Arena
+671,,Commerzbank-Arena
+672,,Signal-Iduna-Park
+673,,Stadion Nürnberg
+674,,Imtech-Arena
+676,,Westfalenstadion
+677,Leipzig,Red-Bull-Arena
+692,Wolfsburg,VW-Arena
+693,Freiburg,Dreisamstadion
+701,Frankfurt,Volksbank-Stadion
+708,Bremen,
+709,Stuttgart,Mercedes-Benz Arena
+710,Nürnberg,Stadion Nürnberg
+719,Hannover,
+720,Nürnberg,Städtisches Stadion
+721,Frankfurt,Stadion am Bornheimer Hang
+722,Paderborn,Benteler-Arena
+723,Hamburg,Millerntorstadion
+724,Regensburg,Jahn-Stadion
+730,Kaiserslautern,Betzenberg
+744,Dortmund,
+764,Dortmund,Signal-Iduna Park
+765,,Eintracht-Stadion
+766,,Sparkassen-Erzgebirgestadion
+767,,Fritz-Walter-Stadion
+772,Aue,Sparkassen-Ergebirge-Stadion
+773,Bochum,Revirpowerstadion
+774,Bochum,Revirpower-Stadion
+776,Freiburg,Mage-Solar-Stadion
+777,Hamburg,Millerntor Stadion
+785,Mainz,Coface Arena
+786,Köln,Rheinenergie Stadion (Müngersdorfer Stadion)
+787,Frankfurt,Volksbank Stadion
+788,Köln,Rheinenergie Stadion
+789,Köln,Müngersdorfer Stadion
+795,Aue,Sparkassenstadion
+796,Cottbus,St. d. Freundschaft
+797,Wolfsburg,Am Elsterweg
+798,Fürth,Trolli Arena
+799,Aalen,Scholz Arena
+800,Nürnberg,Grundig Stadion
+810,Paderborn,
+815,Berlin,An der Alten Försterei
+836,Bielefeld,SchücoArena
+843,Freiburg,
+844,Gladbach,
+845,Hannover,HDI Arena
+847,Aue,Erzgebirgstadion
+881,Darmstadt,Böllenfalltor
+887,Frankfurt am Main,Commerzbank-Arena
+900,Rostock,Ostseestadion
+905,Karlsruhe,Wildpark-Stadion
+906,Aue,Erzgebirg-Stadion
+934,Berlin,Olympiastadion Berlin
+942,Braunschweig,Eintracht-Stadion
+943,Frankfurt am Main,Frankfurter Volksbank Stadion
+944,Hannover,HDI-Arena
+946,Würzburg,Flyeralarm Arena
+948,Darmstadt,Merck-Stadion am Böllenfalltor
+966,Freiburg,Schwarzwald-Stadion
+967,Fürth,Stadion am Laubenweg
+970,Freiburg,Schwarzwaldstadion
+974,Dortmund,Signal Iduna Park
+977,Berlin,Olympiastadion
+978,Köln,Rhein Energie Stadion
+979,Augsburg,
+980,Hoffenheim,
+982,Gladbach,Borussia Park
+983,Schalke,Veltins Arena
+984,Schalke,Veltins Arena
+985,Gladbach,Borussia Park
+986,Schalke,
+997,Regensburg,Continental Arena
+1002,Elversberg,Ursapharm-Arena an der Kaiserlinde
+1010,Paderborn,Benteler Arena
+1029,Augsburg,WWK Arena
+1030,Hamburg,Volksparkstadion
+1079,Augsburg,WWK-Arena
+1080,Darmstadt,Jonathan-Heimes-Stadion am Böllenfalltor
+1081,Mainz,Opel-Arena
+1082,Sinsheim,
+1084,Darmstadt,Jonathan-Heimes-Stadion am Böllenfalltor
+1085,Freiburg,Schwarzwald-Stadion
+1086,Leibzig,Red Bull Arena
+1091,,
+1092,Fürth,Sportpark Ronhof Thomas Sommer
+1093,Bochum,Vonovia Ruhrstadion
+1094,Dresden,DDV-Stadion
+1095,Stuttgart,Neckarstadion
+1096,Leverfkusen,BayArena
+1098,Volksparkstadion,Hamburg
+1103,Mainz,Opel Arena
+1104,Sandhausen,BWT-Stadion am Hardtwald
+1106,"""Hamburg",Millerntor-Stadion
+1107,Fürth,Sportpark Ronhof | Thomas Sommer
+1111,Nürnberg,Max-Morlock-Stadion
+1113,Nürnberg,Max Morlock Stadion
+1151,Hamburgt,Millerntor-Stadion
+1169,Stuttgart,
+1172,Osnabrück,Bremer Brücke
+1202,München,
+1217,Mönchengladbach,
+1279,,Schauinsland-Reisen-Arena
+1291,Sinsheim,PreZero Arena
+1294,Sinsheim,PreZero-Arena
+1295,Düsseldorf,Merkur Spielarena
+1296,sorry,
+1314,Aue,Sparkassen-Erzgebirgstadion
+1315,Düsseldorf,Merkur Spiel-Arena
+1316,Geldenkirchen,Veltins Arena
+1344,Aue-Bad Schlema,Erzgebirgsstadion
+1345,Berlin,Zur alten Försterei
+1346,Frankfurt,Deutsche Bank Park
+1362,,
+1461,,
+1474,,
+1475,,
+1482,Paderborn,Home Deluxe Arena
+1483,Fürth,Sportpark Ronhof
+1742,Magdeburg,Avnet Arena
+1821,Hannover,Heinz-von-Heiden-Arena

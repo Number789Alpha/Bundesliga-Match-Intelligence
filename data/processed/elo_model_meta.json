@@ -1,0 +1,117 @@
+{
+  "best_k_factor": 16.0,
+  "best_home_bonus": 55.0,
+  "train_seasons": [
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018
+  ],
+  "test_seasons": [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+  ],
+  "backtest": {
+    "n_test_matches": 4284,
+    "elo_brier": 0.62384,
+    "baseline_brier": 0.65057,
+    "brier_improvement_pct": 4.11,
+    "elo_accuracy": 0.4685,
+    "baseline_accuracy": 0.4337,
+    "elo_fav_win_rate": 0.4837,
+    "avg_home_goals_train": 1.5663,
+    "avg_away_goals_train": 1.228,
+    "baseline_rates": {
+      "home": 0.4454,
+      "draw": 0.2638,
+      "away": 0.2908
+    },
+    "calibration": [
+      {
+        "bucket": "10\u201320%",
+        "n_matches": 1,
+        "predicted_home_prob": 0.1967,
+        "actual_home_rate": 0.0
+      },
+      {
+        "bucket": "20\u201330%",
+        "n_matches": 97,
+        "predicted_home_prob": 0.2616,
+        "actual_home_rate": 0.1237
+      },
+      {
+        "bucket": "30\u201340%",
+        "n_matches": 517,
+        "predicted_home_prob": 0.3633,
+        "actual_home_rate": 0.2573
+      },
+      {
+        "bucket": "40\u201350%",
+        "n_matches": 1697,
+        "predicted_home_prob": 0.4561,
+        "actual_home_rate": 0.3654
+      },
+      {
+        "bucket": "50\u201360%",
+        "n_matches": 1497,
+        "predicted_home_prob": 0.5427,
+        "actual_home_rate": 0.505
+      },
+      {
+        "bucket": "60\u201370%",
+        "n_matches": 392,
+        "predicted_home_prob": 0.6381,
+        "actual_home_rate": 0.699
+      },
+      {
+        "bucket": "70\u201380%",
+        "n_matches": 82,
+        "predicted_home_prob": 0.7377,
+        "actual_home_rate": 0.7683
+      },
+      {
+        "bucket": "80\u201390%",
+        "n_matches": 1,
+        "predicted_home_prob": 0.8153,
+        "actual_home_rate": 0.0
+      }
+    ]
+  },
+  "grid_top5": [
+    {
+      "k_factor": 16.0,
+      "home_bonus": 55.0,
+      "train_brier_es": 0.16697
+    },
+    {
+      "k_factor": 16.0,
+      "home_bonus": 70.0,
+      "train_brier_es": 0.167178
+    },
+    {
+      "k_factor": 20.0,
+      "home_bonus": 55.0,
+      "train_brier_es": 0.167332
+    },
+    {
+      "k_factor": 20.0,
+      "home_bonus": 70.0,
+      "train_brier_es": 0.167481
+    },
+    {
+      "k_factor": 16.0,
+      "home_bonus": 40.0,
+      "train_brier_es": 0.167581
+    }
+  ]
+}
